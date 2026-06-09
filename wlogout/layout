@@ -1,0 +1,23 @@
+{
+    "label": "lock",
+    "action": "omarchy-lock-screen",
+    "text": "Lock",
+}
+
+{
+    "label": "shutdown",
+    "action": "omarchy-cmd-shutdown",
+    "text": "Shutdown",
+}
+
+{
+    "label" : "logout",
+    "action" : "hyprctl dispatch exit 0",
+    "text" : "Logout",
+}
+
+{
+    "label": "reboot",
+    "action": "omarchy-cmd-reboot",
+    "text": "Reboot",
+}

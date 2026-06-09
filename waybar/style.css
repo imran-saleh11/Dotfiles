@@ -1,0 +1,187 @@
+* {
+  font-family: 'JetBrainsMono Nerd Font';
+  font-size: 12px;
+  font-weight: 600;
+}
+
+window#waybar {
+    background-color: rgba(0, 0, 0, 1);
+    color: #ffffff;
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+#workspaces {
+    background: transparent;
+    padding: 0.1rem 0.65rem;
+    margin: 0.1rem 0rem;
+}
+
+#workspaces button {
+    margin: 0 0.2rem;
+    padding: 0 0.25rem;
+    border-radius: 0.3rem;
+    background: transparent;
+    color: rgba(200, 200, 200, 1);
+    border: 0.09rem solid rgba(100, 100, 100, 1);
+    transition-duration: .2s;
+}
+
+@keyframes blink-orange {
+    to {
+        background: rgba(207, 58, 95, 1);    /* this is where you tweak the theme */
+    }
+}
+
+#workspaces button.empty {
+    color: rgba(200, 200, 200, 1);
+    border: 0.1rem solid transparent;
+}
+
+#workspaces button.active {
+    color: black;
+    background: rgba(255, 255, 255, 1);       
+    font-weight: bold;
+    border: 0.1rem solid rgba(255, 255, 255, 0.3);
+}
+
+#workspaces button:hover {
+   color: black;
+   background: rgba(255, 255, 255, 1);
+   font-weight: bold;
+   text-shadow: none;
+}
+
+#workspaces button.urgent {
+    animation-name: blink-orange;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: 10;
+    animation-direction: alternate;
+}
+
+@keyframes blink {
+    to {
+        background-color: #ffffff;
+        color: #000000;
+    }
+}
+
+#battery,
+#pulseaudio,
+#custom-omarchy,
+#custom-screenrecording-indicator,
+#custom-update {
+  min-width: 12px;
+}
+
+#custom-omarchy {
+  margin-left: 8px;
+}
+
+#tray {
+  margin-right: 16px;
+}
+
+#bluetooth {
+  padding-right: 10px;
+  padding-left:  10px;
+  margin-right: 5px;
+}
+
+#network {
+  padding-right: 12px;
+  padding-left:  6px;
+}
+
+#pulseaudio {
+  padding-right: 12px;
+  padding-left:  6px;
+}
+
+#custom-mydate {
+  padding-right: 8px;
+  padding-left: 8px;
+}
+
+#custom-expand-icon {
+  margin-right: 20px;
+}
+
+tooltip {
+  padding: 2px;
+}
+
+#custom-update {
+  font-size: 10px;
+}
+
+#clock {
+  padding-left: 7px;
+  padding-right: 8.75px;
+}
+
+.hidden {
+  opacity: 0;
+}
+
+#custom-screenrecording-indicator {
+  min-width: 12px;
+  margin-left: 5px;
+  font-size: 10px;
+  padding-bottom: 1px;
+}
+
+#custom-screenrecording-indicator.active {
+  color: #a55555;
+}
+
+#custom-notoification {
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+#pulseaudio:hover,
+#custom-screenrecording-indicator:hover,
+#custom-notoification:hover,
+#custom-mydate:hover,
+#network:hover,
+#clock:hover,
+#bluetooth:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+}
+
+/* Waybar popup menu styling */
+menu {
+  border-radius: 8px;
+  background: #000000;
+  color: #E6EEF2;
+  padding: 6px;
+  box-shadow: none;
+  min-width: 100px;
+}
+
+menuitem {
+  border-radius: 6px;
+  padding: 4px 2px;
+  margin: 2px 0;
+}
+
+menuitem:hover {
+  background: rgba(255,255,255,0.09);
+  border-radius: 5px;
+}
+
+#custom-voxtype {
+  min-width: 12px;
+  margin: 0 0 0 7.5px;
+}
+
+#custom-voxtype.recording {
+  color: #a55555;
+}

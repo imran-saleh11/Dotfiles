@@ -1,0 +1,1 @@
+/home/imran/.config/omarchy/current/theme/neovim.lua
